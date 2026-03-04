@@ -1,0 +1,51 @@
+# Compiled classes
+target/
+*.class
+
+# Logs
+*.log
+logs/
+java_server.log
+python_ai.log
+web_server.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Node modules and build
+node_modules/
+build/
+dist/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hadoop logs (too large for git)
+hadoop/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Upload directory (user files)
+uploads/
+
+# PID files
+*.pid
+/tmp/nova_*.pid
